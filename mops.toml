@@ -1,0 +1,15 @@
+dev-dependencies = { }
+
+[package]
+name = "hyperhire-backend"
+version = "1.0.0"
+description = "Production-quality Airbnb-style reservation backend on Internet Computer"
+repository = "https://github.com/hyperhire/backend"
+keywords = [ "airbnb", "reservation", "motoko", "icp", "candb" ]
+license = "MIT"
+
+[dependencies]
+base = "0.11.1"
+candb = "1.0.7"
+serde = "3.3.2"
+sha2 = "0.1.6"
